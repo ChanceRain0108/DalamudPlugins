@@ -2,16 +2,20 @@
   "Author": "ChanceRain, NiGuangOwO, QianChangUwU",
   "Name": "Mortal MJ Plugin",
   "InternalName": "MortalMJPlugin",
-  "AssemblyVersion": "1.0.0.22",
+  "AssemblyVersion": "1.0.0.38",
   "Description": "用 Mortal AI 打多玛方城战",
   "ApplicableVersion": "any",
-  "RepoUrl": "",
-  "Tags": ["mahjong", "mortal", "ai"],
+  "RepoUrl": "https://github.com/goatcorp/SamplePlugin",
+  "Tags": [
+    "mahjong",
+    "mortal",
+    "ai"
+  ],
   "DalamudApiLevel": 15,
   "LoadRequiredState": 0,
   "LoadSync": false,
   "CanUnloadAsync": false,
   "LoadPriority": 0,
   "Punchline": "Mortal AI 自动打麻将",
-  "AcceptsFeedback": false
+  "AcceptsFeedback": true
 }
