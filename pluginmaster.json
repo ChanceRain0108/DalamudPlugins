@@ -4,7 +4,7 @@
     "Name": "Mortal MJ",
     "InternalName": "MortalMJPlugin",
     "AssemblyVersion": "1.0.0.51",
-    "Description": "FFXIV 国服「多玛方城战」麻将 AI 辅助插件，基于 Mortal AI 提供实时打牌建议与自动化（自动出牌/吃碰杠荣和/自动点下一局/看整桌/打牌随机化/手打高亮建议牌）。需要额外配置 Mortal AI 环境，详见仓库 README。",
+    "Description": "使用神秘麻将模型进行一些神秘自动打牌，获得一些神秘分数。请支持蝉时雨、逆光喵、浅唱~",
     "ApplicableVersion": "any",
     "Tags": [
       "mahjong",
