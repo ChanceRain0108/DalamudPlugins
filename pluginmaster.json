@@ -3,7 +3,7 @@
     "Author": "ChanceRain, NiGuangOwO, QianChangUwU",
     "Name": "Mortal MJ",
     "InternalName": "MortalMJPlugin",
-    "AssemblyVersion": "1.0.0.60",
+    "AssemblyVersion": "1.0.0.61",
     "Description": "使用神秘麻将模型进行一些神秘自动打牌，获得一些神秘分数。请支持蝉时雨、逆光喵、浅唱~",
     "ApplicableVersion": "any",
     "Tags": [
@@ -21,6 +21,6 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797672638
+    "LastUpdate": 1797759926
   }
 ]
